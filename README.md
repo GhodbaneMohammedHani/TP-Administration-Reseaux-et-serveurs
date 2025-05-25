@@ -47,7 +47,7 @@ TP Administration Reseaux
 ## Lab 5 : ACL Lab
 <img width="478" alt="acllab" src="https://github.com/user-attachments/assets/3d17beee-d0c5-48f4-8a67-80aa91ff533d" />
 
-## Access list 
+## Show Access list 
 <img width="319" alt="showaccesslist" src="https://github.com/user-attachments/assets/c8822b99-da9f-44b2-b730-268e91ada92c" />
 
 
